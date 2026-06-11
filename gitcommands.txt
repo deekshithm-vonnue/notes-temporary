@@ -19,7 +19,6 @@ chore: non-code, dev experience related commits
 commit message explaining:
 - what you did ?
 - why you did ?
-- 
 
 sample commit:
 
