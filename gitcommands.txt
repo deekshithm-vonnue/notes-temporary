@@ -7,11 +7,27 @@ git add
 
 ## git commit
 
+format: 
 
-git push 
-git pull origin
+[feat | fix | refactor | chore]: _short_title_no_longer_than_limit
 
-git rebase 
+feat: feature - something new you build
+fix: something broke, you're fixing init
+refactor: nothing broke, code cleanup, aesthetic in general
+chore: non-code, dev experience related commits
+
+commit message explaining:
+- what you did ?
+- why you did ?
+- 
+
+sample commit:
+
+refactor: remove unused spacing
+
+- there where a lot of spacing between the html files
+- removing them for readability
+
 git branch -m
 git checkout {branch_name}
 
