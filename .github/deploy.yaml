@@ -1,0 +1,16 @@
+name: Hello World Workflow
+
+# This controls when the workflow will run (on every git push or manual trigger)
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  say-hello:
+    # The type of virtual runner machine the job will run on
+    runs-on: ubuntu-latest
+
+    steps:
+      # A single step executing a standard shell echo command
+      - name: Print Hello World
+        run: echo "Hello, World!"

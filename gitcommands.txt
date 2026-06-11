@@ -19,7 +19,6 @@ chore: non-code, dev experience related commits
 commit message explaining:
 - what you did ?
 - why you did ?
-- 
 
 sample commit:
 
@@ -29,5 +28,13 @@ refactor: remove unused spacing
 - removing them for readability
 
 git branch -m
-git checkout {branch_name}
+git checkout -b {branch_name}
+
+-b flag for creating a new branch if it doesn't already exists
+
+{branch_name} rules: depends on project, but usually good pattern would be:
+
+feat/implement-github-pages
+fix/broken-links
+refactor/main-js
 
