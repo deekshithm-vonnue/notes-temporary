@@ -1,0 +1,17 @@
+
+git init
+For initialising git repo
+
+
+git add 
+
+## git commit
+
+
+git push 
+git pull origin
+
+git rebase 
+git branch -m
+git checkout {branch_name}
+
